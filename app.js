@@ -1,5 +1,5 @@
 // ---------- CONFIGURAÇÃO ----------
-const WHATSAPP = "258849686816";
+const WHATSAPP = "258877426004";
 const GOOGLE_CLIENT_ID = "";        // cole aqui o ID de cliente do Google (termina em .apps.googleusercontent.com)
 const VENDEDORES = [];              // emails Google que entram como vendedor, ex.: ["maria@gmail.com"]
 const SENHA_VENDEDOR = "mavy2026";  // código do vendedor. Troque por um código seu
@@ -11,40 +11,61 @@ const ICONE = {bolos:"Bolos", sobremesas:"Sobremesas", buques:"Buquês", doces:"
 // [número da foto, categoria, nome, preço (opcional), preço antigo (opcional)]
 // A foto 13 corresponde a img/IMG-20261215-WA0013. Mude nomes e preços à vontade.
 const LISTA = [
- [13,"bolos","Bolo de chocolate com morangos"],[14,"bolos","Bolo branco com velas"],
- [15,"doces","Caixa de doces variados"],[16,"buques","Cesta de presente com frutas"],
- [17,"bolos","Bolo de formatura"],[18,"sobremesas","Pudim de leite"],
- [19,"bolos","Bolo alto de creme"],[20,"doces","Caixa de presente"],
- [21,"bolos","Bolo de borboletas roxas"],[22,"bolos","Bolo com iniciais"],
+ [13,"bolos","Bolo de chocolate com morangos"],[14,"bolos","Vintage Cake"],
+ [15,"doces","Caixa de donuts"],[16,"sobremesas","Bandeja de pequeno-almoço"],
+ [17,"bolos","Bolo de graduação"],[18,"sobremesas","Pudim de leite"],
+ [19,"bolos","Vintage Cake"],[20,"sobremesas","Bandeja de pequeno-almoço (caixa)"],
+ [21,"bolos","Bolo de borboletas roxas"],[22,"bolos","Bolo de noivado"],
  [23,"bolos","Bolo alto azul"],[24,"bolos","Bolo de aniversário branco"],
- [25,"buques","Buquê rosa com rosas vermelhas"],[26,"bolos","Bolo rosa decorado"],
- [27,"bolos","Bolo azul de aniversário"],[28,"sobremesas","Fatias de doce caseiro"],
- [29,"buques","Buquê de guloseimas"],[30,"buques","Buquê branco com rosas vermelhas"],
+ [25,"buques","Buquê rosa de rosas naturais"],[26,"bolos","Bolo rosa decorado"],
+ [27,"bolos","Bolo azul de aniversário"],[28,"salgados","Almofadinhas picantes"],
+ [29,"buques","Buquê de guloseimas"],[30,"buques","Buquê branco de rosas naturais"],
  [31,"salgados","Pizza caseira"],[32,"buques","Buquê de rosas amarelas e vermelhas"],
  [33,"buques","Buquê de flores amarelas"],[34,"buques","Buquê preto com flores amarelas"],
  [35,"bolos","Bolo do Barcelona"],[36,"bolos","Bolo de chocolate"],
- [37,"bolos","Bolo de caramelo"],[38,"buques","Buquê de chocolates"],
- [39,"buques","Buquê preto de rosas vermelhas"],[40,"buques","Buquê de rosas vermelhas"],
+ [37,"bolos","Bolo mil folhas"],[38,"buques","Buquê de chocolates"],
+ [39,"buques","Buquê preto de rosas naturais"],[40,"buques","Buquê de rosas naturais"],
  [41,"bolos","Bolo alto rosa e preto"],[42,"bolos","Bolo de chocolate caseiro"],
  [43,"bolos","Bolo de chocolate com coco"],[44,"buques","Buquê branco e preto"],
  [45,"bolos","Bolo de baunilha com caramelo"],[46,"bolos","Bolo branco com corações"],
  [47,"bolos","Bolo rosa de aniversário"],[48,"bolos","Bolo verde personalizado"],
  [49,"bolos","Bolo laranja decorado"],[50,"buques","Buquê branco de rosas"],
  [51,"buques","Buquê preto elegante"],[52,"salgados","Folhados de salsicha"],
- [53,"bolos","Bolo branco com rosa"],[54,"doces","Brigadeiros dourados"],
+ [53,"bolos","Bolo branco com rosa"],[54,"doces","Bolachinhas douradas"],
  [55,"bolos","Bolo de futebol azul e grená"],[56,"bolos","Bolo de aniversário vermelho"],
  [57,"bolos","Bolo de chocolate em anel"],[58,"buques","Buquê de rosas e flores amarelas"],
- [59,"bolos","Bolo azul-marinho com rosa"],[60,"bolos","Bolo com mensagem"],
+ [59,"bolos","Bolo azul-marinho com rosa"],[60,"bolos","Bentley Cake"],
  [61,"bolos","Bolo rosa alto"],[62,"buques","Buquê amarelo e preto"],
- [63,"bolos","Bolo red velvet"],[64,"doces","Caixa de doces com laço vermelho"],
- [65,"buques","Buquê rosa com rosas"],[66,"salgados","Pãezinhos recheados"],
+ [63,"bolos","Bolo red velvet"],[64,"bolos","Box Bentley Cake"],
+ [65,"buques","Buquê rosa com rosas"],[66,"salgados","Enroladinhos de salsicha"],
  [67,"bolos","Bolo do Real Madrid"],[68,"salgados","Salgados folhados"],
  [69,"buques","Buquê preto de rosas"],[70,"salgados","Pastéis caseiros"],
  [71,"buques","Buquê de rosas com papel preto"]
 ];
-const BASEPROD = LISTA.map(([n,cat,nome,preco,antes],id)=>({id,n,cat,nome,preco:preco||BASE[cat],antes,icone:ICONE[cat]}));
+// Fotos novas: IMG-20261218-WA00xx (25 = IMG-20261218-WA0025). As fotos 0 e 1 são o menu e não entram aqui.
+const LISTA2 = [
+ [25,"doces","Caixa de doces"],[26,"bolos","Bolo de aniversário vermelho"],
+ [27,"doces","Caixa de presente com laço rosa"],[28,"buques","Buquê grande de rosas naturais"],
+ [29,"bolos","Bolo de chocolate em anel"],[30,"buques","Buquê de flores roxas"],
+ [31,"bolos","Bolo rosa em anel"],[32,"salgados","Pastéis de meia-lua"],
+ [33,"doces","Doce caseiro dourado"],[34,"bolos","Box Bentley Cake"],
+ [35,"doces","Caixa de donuts"],[36,"salgados","Pizza caseira"],
+ [37,"doces","Folhados com chocolate"],[38,"bolos","Bolo azul decorado"],
+ [39,"doces","Doces de chocolate"],[40,"buques","Buquê branco de flores"],
+ [41,"buques","Buquê de flores azuis"],[42,"salgados","Folhados dourados"],
+ [43,"sobremesas","Sobremesa de maracujá"],[44,"salgados","Salgados dourados"],
+ [45,"salgados","Salgados variados"],[46,"buques","Buquê rosa de flores mistas"],
+ [47,"buques","Rosas naturais"],[48,"salgados","Pizza de azeitonas"],
+ [49,"buques","Buquê rosa de guloseimas"],[50,"bolos","Bolo azul redondo"],
+ [51,"bolos","Bolo temático de super-herói"],[52,"bolos","Bolo laranja em anel"],
+ [53,"doces","Brownies"],[54,"buques","Buquê de borboletas azuis"],
+ [55,"buques","Buquê azul com borboletas"]
+];
+const BASEPROD = LISTA.map(([n,cat,nome,preco,antes]) => ({n,d:"20261215",cat,nome,preco,antes}))
+  .concat(LISTA2.map(([n,cat,nome,preco,antes]) => ({n,d:"20261218",cat,nome,preco,antes})))
+  .map((p,id) => ({...p, id, preco:p.preco||BASE[p.cat], icone:ICONE[p.cat]}));
 let PRODUTOS = BASEPROD;
-const porN = n => PRODUTOS.find(p=>p.n===n);
+const porN = n => PRODUTOS.find(p => p.n===n && p.d==="20261215");
 const $ = s => document.querySelector(s);
 const ler = k => { try { return JSON.parse(localStorage.getItem(k)) || []; } catch { return []; } };
 const lerObj = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
@@ -71,11 +92,12 @@ function guardar(){
   document.querySelectorAll(".contaTxt").forEach(e => e.textContent = sessao ? sessao.nome.split(" ")[0] : "Entrar");
   document.querySelectorAll(".baixo a").forEach(a => a.classList.toggle("ativo", a.getAttribute("href") === (location.hash || "#/")));
 }
+const dataMin = () => { const d = new Date(); d.setDate(d.getDate()+2); const z = n => String(n).padStart(2,"0"); return `${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())}`; };
 const mt = v => v.toLocaleString("pt-PT") + " MT";
 const EXT = ["jpg","jpeg","JPG","JPEG","png","webp"];
 const foto = p => {
   if(p.img) return `<div class="foto"><img src="${p.img}" alt="${esc(p.nome)}" loading="lazy"></div>`;
-  const base = `img/IMG-20261215-WA${String(p.n).padStart(4,"0")}`;
+  const base = `img/IMG-${p.d}-WA${String(p.n).padStart(4,"0")}`;
   return `<div class="foto"><img src="${base}.jpg" alt="${esc(p.nome)}" loading="lazy" data-base="${base}" data-i="0" data-icone="${p.icone}" onerror="trocaExt(this)"></div>`;
 };
 // Se a extensão não for .jpg, tenta as outras; no fim mostra o emoji
@@ -114,7 +136,7 @@ const TELAS = {
     if(!p) return `<p class="painel">Produto não encontrado.</p>`;
     return `<section class="painel produto">${foto(p)}<div class="coluna"><h1>${esc(p.nome)}</h1>
     <div>${precoHtml(p)}</div>
-    <p>Preparado por encomenda. Indique sabor, mensagem e data ao finalizar.</p>
+    <p>Preparado por encomenda. Os pedidos são entregues 2 dias depois de feitos.</p>
     <div class="qtd"><button data-q="-1" aria-label="Menos">−</button><span id="q">1</span><button data-q="1" aria-label="Mais">+</button></div>
     <button class="btn" data-add="${p.id}">Adicionar ao carrinho</button>
     <button class="btn escuro" data-add="${p.id}" data-ir>Comprar agora</button></div></section>
@@ -160,7 +182,8 @@ const TELAS = {
       <form class="painel coluna" id="pedido"><span class="preco">Total: ${mt(total)}</span>
       <input name="nome" placeholder="O seu nome" required>
       <input name="local" placeholder="Local de entrega" required>
-      <label>Data de entrega<input name="data" type="date" required></label>
+      <label>Data de entrega<input name="data" type="date" min="${dataMin()}" required></label>
+      <p class="msg">Os pedidos são entregues 2 dias depois de feitos.</p>
       <textarea name="notas" placeholder="Sabor, mensagem no bolo…"></textarea>
       <button class="btn">Enviar pedido no WhatsApp</button></form></div>`;
   }
@@ -170,9 +193,9 @@ const TELAS = {
 // ---------- Carrossel da página inicial ----------
 // fotos: números das fotos da pasta img (13 = IMG-20261215-WA0013)
 const SLIDES = [
- {cl:"rosa", titulo:"Bolos para todas as festas", texto:"Aniversários, casamentos e formaturas, feitos à sua medida.", btn:"Ver bolos", href:"#/categoria/bolos", fotos:[13,35,19], icone:"Bolos"},
+ {cl:"rosa", titulo:"Bolos para todos os eventos", texto:"Aniversários, casamentos e graduações, feitos ao seu gosto.", btn:"Ver bolos", href:"#/categoria/bolos", fotos:[13,35,19], icone:"Bolos"},
  {cl:"escuro", titulo:"Buquês que dizem tudo", texto:"Rosas, flores e chocolates para presentear quem você ama.", btn:"Ver buquês", href:"#/categoria/buques", fotos:[25,30,39], icone:"Buquês"},
- {cl:"rosa", titulo:"Doces e sobremesas caseiras", texto:"Brigadeiros, pudim e caixas de presente.", btn:"Ver doces", href:"#/categoria/doces", fotos:[54,18,64], icone:"Doces"},
+ {cl:"rosa", titulo:"Doces e bandejas de pequeno-almoço", texto:"Bolachinhas, pudim e donuts feitos com carinho.", btn:"Ver doces", href:"#/categoria/doces", fotos:[54,18,16], icone:"Doces"},
  {cl:"ouro", titulo:"Salgados quentinhos", texto:"Folhados, pastéis e pizzas para o seu evento.", btn:"Ver salgados", href:"#/categoria/salgados", fotos:[52,66,70], icone:"Salgados"}
 ];
 const fotoN = (n,icone) => {
@@ -306,6 +329,7 @@ document.addEventListener("submit", async e => {
     return;
   }
   const f=new FormData(e.target);
+  if(f.get("data") < dataMin()){ avisar("A entrega é possível a partir de 2 dias depois do pedido."); return; }
   const itens=carrinho.map(i=>`- ${i.q}x ${achar(i.id).nome} (${mt(achar(i.id).preco*i.q)})`).join("\n");
   const total=carrinho.reduce((t,i)=>t+achar(i.id).preco*i.q,0);
   const msg=`Olá Mavy Cake! Quero encomendar:\n${itens}\nTotal: ${mt(total)}\nNome: ${f.get("nome")}\nEntrega: ${f.get("local")}, ${f.get("data")}\nNotas: ${f.get("notas")||"-"}`;
@@ -313,3 +337,14 @@ document.addEventListener("submit", async e => {
 });
 addEventListener("hashchange", mostrar);
 mostrar();
+
+// ---------- Intro com o logo ----------
+(function(){
+  const i = document.getElementById("intro"); if(!i) return;
+  let visto = false;
+  try { visto = sessionStorage.getItem("mavy_intro") === "1"; } catch {}
+  if(visto){ i.remove(); return; }
+  const fechar = () => { i.classList.add("sai"); setTimeout(() => i.remove(), 700); try { sessionStorage.setItem("mavy_intro","1"); } catch {} };
+  i.addEventListener("click", fechar);
+  setTimeout(fechar, 2600);
+})();
